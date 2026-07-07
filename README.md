@@ -35,7 +35,7 @@ logger.info("アプリケーション開始")
 PyPI には登録していません。`rotating_gzip_logger.py` を自分のプロジェクトにコピーして使ってください。
 
 ```bash
-curl -O https://raw.githubusercontent.com/pikata365/rotating-gzip-logger/rotating_gzip_logger.py
+curl -O https://raw.githubusercontent.com/pikata365/rotating-gzip-logger/main/rotating_gzip_logger.py
 ```
 
 ## 使い方
